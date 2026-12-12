@@ -18,7 +18,7 @@ JavaScript/TypeScript, React, FastAPI, PostgreSQL, and WebSockets.
 - Main technologies shown: Python, JavaScript, TypeScript, React, FastAPI,
   Redis, PostgreSQL, WebSockets, Swift, SwiftUI, AppKit, IOKit, Stripe, Supabase,
   Cloudflare Workers, Node.js, Express, HTML, CSS, Three.js, and Vercel.
-- Last updated: October 2026.
+- Last updated: December 2026.
 
 ## Projects
 
@@ -27,6 +27,14 @@ JavaScript/TypeScript, React, FastAPI, PostgreSQL, and WebSockets.
   Google Pay, and an offline mode for working with no signal. React and
   TypeScript on Cloudflare Workers (Hono, D1, R2) with Stripe Connect.
   Built with a business partner. Site: https://knockround.co.uk/. App: https://app.knockround.co.uk/.
+- [Knockins](https://josephsamadi.uk/project/knockins/): free iPhone game, on sale since
+  November 2026. 157 original 3D creatures, home screen widgets and live battles. React,
+  TypeScript and Babylon.js in Capacitor, with Swift widgets and a Cloudflare Workers back end
+  (Hono, D1, Durable Objects). Site: https://knockins.co.uk/.
+- [In This Town](https://josephsamadi.uk/project/in-this-town/): free iPhone and iPad game, on sale
+  since December 2026. Five 3D towns, 166 pets and a rule that changes every two minutes.
+  JavaScript and three.js in Capacitor, with Cloudflare Workers for friends and trades.
+  Site: https://inthistown.app/.
 - [SkillHanger](https://josephsamadi.uk/project/skillhanger/):
   Free, open-source native macOS app built with SwiftUI and AppKit for
   discovering and managing Codex and Claude Code skills and plugins,
