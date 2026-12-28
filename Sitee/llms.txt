@@ -28,6 +28,7 @@ JavaScript/TypeScript, React, FastAPI, PostgreSQL, and WebSockets.
 - [Care agency websites](https://josephsamadi.uk/care-agency-websites): for home care agencies and small care companies, with the CQC rating shown the way CQC asks. £350 once for a one-page site.
 - [Charity website study, December 2026](https://josephsamadi.uk/charity-website-study): all 103,644 website addresses on the Charity Commission register for England and Wales, opened on 28 December 2026. 14,158 (13.7%) lead nowhere: 22.4% for charities under £10,000 a year, 1.7% over £10 million. Totals are free to quote with a link.
 - [Browser game to iPhone](https://josephsamadi.uk/browser-game-to-iphone): browser games turned into iPhone and iPad apps, from £1,500 fixed.
+- [App Store checklist for browser games](https://josephsamadi.uk/browser-game-app-store-checklist): what to fix, which App Review rules apply and how to send it, plus what 14 browser games did when opened at iPhone 13 size on 28 December 2026.
 
 ## Projects
 
