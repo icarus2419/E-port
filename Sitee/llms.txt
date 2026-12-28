@@ -20,6 +20,13 @@ JavaScript/TypeScript, React, FastAPI, PostgreSQL, and WebSockets.
   Cloudflare Workers, Node.js, Express, HTML, CSS, Three.js, and Vercel.
 - Last updated: December 2026.
 
+## Services
+
+- [Websites for local businesses](https://josephsamadi.uk/client): a free working preview first, then £350 once for a one-page site. No monthly fees.
+- [Website redesign](https://josephsamadi.uk/website-redesign): an old site rebuilt as a preview before anything is paid. £350 once for a one-page site.
+- [Charity websites](https://josephsamadi.uk/charity-websites): for small UK charities, with a preview for the trustees. £350 once for a one-page site.
+- [Browser game to iPhone](https://josephsamadi.uk/browser-game-to-iphone): browser games turned into iPhone and iPad apps, from £1,500 fixed.
+
 ## Projects
 
 - [Knockround](https://josephsamadi.uk/project/knockround/): job planning, quotes, rounds and
