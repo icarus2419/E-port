@@ -26,6 +26,11 @@ JavaScript/TypeScript, React, FastAPI, PostgreSQL, and WebSockets.
 - [Website redesign](https://josephsamadi.uk/website-redesign): an old site rebuilt as a preview before anything is paid. £350 once for a one-page site.
 - [Charity websites](https://josephsamadi.uk/charity-websites): for small UK charities, with a preview for the trustees. £350 once for a one-page site.
 - [Care agency websites](https://josephsamadi.uk/care-agency-websites): for home care agencies and small care companies, with the CQC rating shown the way CQC asks. £350 once for a one-page site.
+- [What a website costs in the UK](https://josephsamadi.uk/website-cost-uk): prices checked on 31 December 2026 for doing it yourself, a freelancer and an agency, what you pay each year after, and a calculator.
+- [Tradesman websites](https://josephsamadi.uk/tradesman-websites): for plumbers, electricians, builders and other trades. £350 once for a one-page site.
+- [Restaurant websites](https://josephsamadi.uk/restaurant-websites): for restaurants, cafes and takeaways, with the menu as real words. £350 once for a one-page site.
+- [Therapist websites](https://josephsamadi.uk/therapist-websites): for counsellors and private therapists, with registration shown the right way. £350 once for a one-page site.
+- [One-page websites](https://josephsamadi.uk/one-page-website): what fits on one page, when one page is enough and when it isn't. £350 once.
 - [Charity website study, December 2026](https://josephsamadi.uk/charity-website-study): all 103,644 website addresses on the Charity Commission register for England and Wales, opened on 28 December 2026. 14,158 (13.7%) lead nowhere: 22.4% for charities under £10,000 a year, 1.7% over £10 million. Totals are free to quote with a link.
 - [Browser game to iPhone](https://josephsamadi.uk/browser-game-to-iphone): browser games turned into iPhone and iPad apps, from £1,500 fixed.
 - [App Store checklist for browser games](https://josephsamadi.uk/browser-game-app-store-checklist): what to fix, which App Review rules apply and how to send it, plus what 14 browser games did when opened at iPhone 13 size on 28 December 2026.
